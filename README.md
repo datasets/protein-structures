@@ -1,3 +1,7 @@
+Annual PDB experimental structure releases by method, 1976–18 November 2026, and AlphaFold DB predicted structure counts by release, 2021–2025. Frozen snapshot; 2026 is partial.
+
+## Coverage and sources
+
 How many protein structures have scientists measured, how, and how does that compare with the structures AlphaFold has predicted? This dataset counts the experimentally determined structures released in the Protein Data Bank (PDB) each year from 1976 to 18 November 2026, split by experimental method (X-ray crystallography, cryo-electron microscopy, NMR and others), with running totals. Alongside it is a small table of the size of the AlphaFold Protein Structure Database (AlphaFold DB) at each release from July 2021 to September 2025. Units are counts of PDB entries and of predicted structures.
 
 ## What stands out
